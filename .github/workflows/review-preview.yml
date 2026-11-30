@@ -39,7 +39,7 @@ jobs:
           node-version: '20.x'
           cache: npm
           cache-dependency-path: JdhPro.Web/package-lock.json
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -119,7 +119,7 @@ jobs:
       pull-requests: write
     steps:
       # Deliberately do not checkout or execute PR code in the write-permission job.
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v9
         env:
           SITE_URL: ${{ needs.preview.outputs.site_url }}
           GALLERY_URL: ${{ needs.preview.outputs.gallery_url }}
