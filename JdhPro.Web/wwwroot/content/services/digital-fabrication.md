@@ -24,7 +24,7 @@ Laser engraving and cutting, CNC milling, and PCB manufacturing. Visit [machine4
 
 - xTool F2 Ultra: laser engraving and cutting
 - xTool F2 Ultra UV: UV laser marking of glass, metal and plastics
-- xTool O1: laser engraving and cutting
+- xTool O1 (details being confirmed)
 - Makera Carvera: CNC milling, PCB production and engraving
 
 ## From idea to part
