@@ -1,6 +1,6 @@
 ---
 title: Digital Fabrication
-icon: cog
+icon: fabrication
 summary: 3D printing, laser, CNC and PCB manufacturing through our fabrication brands
 order: 5
 featured: false
