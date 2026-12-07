@@ -33,3 +33,9 @@ Laser engraving and cutting, CNC milling, and PCB manufacturing. Visit [machine4
 - CAM preparation for laser and CNC toolpaths
 - Prototype runs and small production batches
 - Engineering consultation across both shops
+
+## Key Benefits
+
+- One team from design to finished part
+- Private file handling and honest, non-binding estimates
+- The right process for the job: print, laser, CNC or PCB
