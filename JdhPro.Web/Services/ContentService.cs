@@ -26,7 +26,8 @@ public class ContentService
             "technical-consulting",
             "custom-development",
             "ai-workflow-consulting",
-            "process-engineering"
+            "process-engineering",
+            "digital-fabrication"
         };
 
         var services = new List<Service>();
