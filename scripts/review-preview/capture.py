@@ -161,7 +161,7 @@ def main():
                                     if name == "home":
                                         expect(page.get_by_test_id("service-card")).to_have_count(4)
                                     elif name == "services":
-                                        expect(page.get_by_test_id("service-section")).to_have_count(4)
+                                        expect(page.get_by_test_id("service-section")).to_have_count(5)
                                     elif name == "contact":
                                         expect(page.locator("#app form")).to_be_visible()
                                     overflow = page.evaluate("""() => Math.max(document.documentElement.scrollWidth,
