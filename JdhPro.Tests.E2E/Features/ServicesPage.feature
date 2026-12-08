@@ -6,7 +6,7 @@ Feature: Services Page
 Scenario: Services page loads
   Given I navigate to "/services"
   Then I should see the page title "Our Services"
-  And I should see 4 detailed service sections
+  And I should see 5 detailed service sections
 
 Scenario: Service content is displayed
   Given I navigate to "/services"
